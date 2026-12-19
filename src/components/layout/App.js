@@ -10,6 +10,7 @@ import { mqNavMobile } from '../../styles/breackpoint';
 import * as colors from '../../styles/colors';
 import '../../styles/global';
 import logoStationBlue from '../../images/logo-station-blue.svg';
+import { DOWNLOAD } from '../../const';
 
 const Main = styled('main')`
   display: flex;
@@ -23,37 +24,7 @@ class App extends React.Component {
     navMobileOpen: false,
     scrollY: null,
     data: {
-      "download": {
-        "data": {
-          "button_text": "Download for free",
-          "button_url": {
-            "url": "https://github.com/getstation/desktop-app/releases/latest"
-          },
-          "button_url_mobile": {
-            "url": "https://github.com/getstation/desktop-app/releases/latest"
-          },
-          "plateform_list": [
-            {
-              "type": "apple",
-              "url": {
-                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-mac-arm64.dmg"
-              }
-            },
-            {
-              "type": "windows",
-              "url": {
-                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-win-x64.exe"
-              }
-            },
-            {
-              "type": "linux",
-              "url": {
-                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-linux-x86_64.AppImage"
-              }
-            }
-          ]
-        }
-      },
+      download: DOWNLOAD,
       "header": {
         "data": {
           "logo": {

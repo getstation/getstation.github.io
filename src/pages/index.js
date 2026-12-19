@@ -1,6 +1,7 @@
 import React from 'react';
 import { css } from 'emotion';
 import App from '../components/layout/App';
+import { DOWNLOAD } from '../const';
 import HeroHome from '../components/organims/HeroHome';
 import Reassurance from '../components/organims/Reassurance';
 import Presentation from '../components/organims/Presentation';
@@ -250,38 +251,6 @@ const DATA = {
       "width": 1520,
       "height": 394
     }
-  }
-};
-
-const DOWNLOAD = {
-  "data": {
-    "button_text": "Download for free",
-    "button_url": {
-      "url": "https://github.com/getstation/desktop-app/releases/latest"
-    },
-    "button_url_mobile": {
-      "url": "https://github.com/getstation/desktop-app/releases/latest"
-    },
-    "plateform_list": [
-      {
-        "type": "apple",
-        "url": {
-          "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-mac-arm64.dmg"
-        }
-      },
-      {
-        "type": "windows",
-        "url": {
-          "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-win-x64.exe"
-        }
-      },
-      {
-        "type": "linux",
-        "url": {
-          "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-linux-x86_64.AppImage"
-        }
-      }
-    ]
   }
 };
 
