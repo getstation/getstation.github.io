@@ -7,6 +7,12 @@ exports.onCreateWebpackConfig = ({ stage, loaders, actions }) => {
             test: /auth0-js/,
             use: loaders.null(),
           },
+          {
+            // Node 21+ defines global `navigator`, so lottie-web runs its
+            // browser code during SSR and crashes on `document`.
+            test: /lottie-web/,
+            use: loaders.null(),
+          },
         ],
       },
     });

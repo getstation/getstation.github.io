@@ -36,19 +36,19 @@ class App extends React.Component {
             {
               "type": "apple",
               "url": {
-                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station.dmg"
+                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-mac-arm64.dmg"
               }
             },
             {
               "type": "windows",
               "url": {
-                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-Setup.exe"
+                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-win-x64.exe"
               }
             },
             {
               "type": "linux",
               "url": {
-                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-x86_64.AppImage"
+                "url": "https://github.com/getstation/desktop-app/releases/latest/download/Station-v4.1.0-linux-x86_64.AppImage"
               }
             }
           ]
